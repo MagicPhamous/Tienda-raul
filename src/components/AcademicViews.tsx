@@ -1791,17 +1791,18 @@ export default function AcademicViews({ currentTab }: AcademicViewsProps) {
           className="space-y-6"
         >
           <div className="pb-3 border-b border-stone-200">
-            <h2 className="text-xl font-bold font-display text-[#5D4037]">Vídeo Oficial del Proyecto</h2>
+            <h2 className="text-xl font-bold font-display text-[#5D4037]">Vídeos Oficiales del Proyecto</h2>
             <p className="text-stone-500 text-xs mt-1">Material audiovisual oficial de sustentación técnica, exposición y demostración de la arquitectura del proyecto.</p>
           </div>
 
-          <div className="max-w-4xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl mx-auto">
+            {/* CARD 1: Video 1 */}
             <div className="bg-white rounded-2xl border-2 border-stone-200/60 shadow-md p-5 space-y-4">
               <div className="aspect-video w-full rounded-xl overflow-hidden bg-stone-900 border border-stone-200 flex items-center justify-center relative shadow-inner">
                 <iframe 
                   className="w-full h-full border-0 animate-fade-in"
                   src="https://www.youtube.com/embed/Ahh6rVqv2f0" 
-                  title="Defensa Oficial de Proyecto ADS - UMSA"
+                  title="Defensa Oficial de Proyecto ADS - UMSA - Parte 1"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   allowFullScreen
                 ></iframe>
@@ -1811,22 +1812,54 @@ export default function AcademicViews({ currentTab }: AcademicViewsProps) {
                   <span className="text-[9px] bg-red-100 text-red-700 font-extrabold uppercase px-2 py-0.5 rounded-full font-mono">
                     Defensa Oficial
                   </span>
-                  <span className="text-[9px] bg-amber-100 text-amber-800 font-extrabold uppercase px-2 py-0.5 rounded-full font-mono">
+                  <span className="text-[9px] bg-[#5D4037]/10 text-[#5D4037] font-extrabold uppercase px-2 py-0.5 rounded-full font-mono">
                     Sustentación Técnica
                   </span>
                 </div>
                 <h3 className="font-bold text-stone-900 text-base font-display leading-tight">
-                  Vídeo de Sustentación & Demostración General del Proyecto
+                  Sustentación & Demostración del Proyecto (Parte 1)
                 </h3>
                 <p className="text-xs text-stone-600 font-sans leading-relaxed">
-                  Presentación interactiva de los módulos de la aplicación, modelamiento ambiental, diagramas técnicos y el desarrollo de software diseñado para el Micro Market Mirador.
+                  Presentación de los módulos de la aplicación, modelamiento ambiental, diagramas técnicos y desarrollo de software diseñado para el Micro Market Mirador.
                 </p>
                 <div className="flex flex-wrap items-center gap-3 text-[10px] text-stone-400 font-mono pt-1.5 border-t border-stone-100">
-                  <span>🎓 Defensa de Proyecto ADS - UMSA</span>
+                  <span>🎓 ADS - UMSA</span>
+                  <span>•</span>
+                  <span>💻 Expositor: Equipo Consultor</span>
+                </div>
+              </div>
+            </div>
+
+            {/* CARD 2: Video 2 (New Video) */}
+            <div className="bg-white rounded-2xl border-2 border-stone-200/60 shadow-md p-5 space-y-4">
+              <div className="aspect-video w-full rounded-xl overflow-hidden bg-stone-900 border border-stone-200 flex items-center justify-center relative shadow-inner">
+                <iframe 
+                  className="w-full h-full border-0 animate-fade-in"
+                  src="https://www.youtube.com/embed/AtV4w8mU6cE" 
+                  title="Defensa Oficial de Proyecto ADS - UMSA - Parte 2"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                ></iframe>
+              </div>
+              <div className="space-y-2 pt-1">
+                <div className="flex items-center gap-2">
+                  <span className="text-[9px] bg-amber-100 text-amber-800 font-extrabold uppercase px-2 py-0.5 rounded-full font-mono">
+                    Demostración Práctica
+                  </span>
+                  <span className="text-[9px] bg-[#5D4037]/10 text-[#5D4037] font-extrabold uppercase px-2 py-0.5 rounded-full font-mono">
+                    Exposición Técnica
+                  </span>
+                </div>
+                <h3 className="font-bold text-stone-900 text-base font-display leading-tight">
+                  Presentación Complementaria (Parte 2)
+                </h3>
+                <p className="text-xs text-stone-600 font-sans leading-relaxed">
+                  Paseo de funcionalidades en profundidad, demostración del comportamiento transaccional del sistema y validación de requerimientos del usuario final.
+                </p>
+                <div className="flex flex-wrap items-center gap-3 text-[10px] text-stone-400 font-mono pt-1.5 border-t border-stone-100">
+                  <span>🎓 ADS - UMSA</span>
                   <span>•</span>
                   <span>💻 Expositor: Cristian Carlos & Carlos Fabian</span>
-                  <span>•</span>
-                  <span>📍 Caso de Estudio: Micro Market Mirador</span>
                 </div>
               </div>
             </div>
